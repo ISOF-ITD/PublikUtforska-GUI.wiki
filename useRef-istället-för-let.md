@@ -1,5 +1,29 @@
 # Svar från ChatGPT: kan man använda `let` i React-variabler?
 
+## Min prompt
+
+```
+"""
+//   const [firstStatValue, setFirstStatValue] = useState(null);
+  let firstStatValue = null;
+  const [dataChanged, setDataChanged] = useState(false);
+  const [currentMonth, setCurrentMonth] = useState('');
+
+  // Funktion för att hantera förändring i första statistiken
+  const handleFirstStatChange = (newValue) => {
+    console.log(firstStatValue, newValue, firstStatValue !== newValue)
+    if (firstStatValue !== newValue) {
+      firstStatValue = newValue;
+      setDataChanged(true);
+    }
+  };
+"""
+
+varför behövde jag göra denna förändring för att få koden att fungera?
+```
+
+## Svar
+
 Det låter som att du har stött på en intressant situation där bytet från Reacts `useState` till en vanlig variabel (`let`) löste ett problem du upplevde. För att förstå varför detta hände, är det viktigt att granska hur React hanterar state och hur komponentens livscykel påverkar variabler och state.
 
 ### **Förstå Skillnaden Mellan `useState` och Vanliga Variabler**
