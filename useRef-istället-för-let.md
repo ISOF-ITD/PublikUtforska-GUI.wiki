@@ -1,4 +1,4 @@
-# Svar från ChatGPT: kan man använda `let` i React-variabler?
+# Svar från ChatGPT o1-mini: kan man använda `let` i React-komponenter?
 
 ## Min prompt
 
